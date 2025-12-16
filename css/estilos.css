@@ -1,0 +1,530 @@
+:root {
+  --azul: #40c5d9;
+  --blanco: #fff;
+  --amarillo: #f1f503;
+  --rojo: #a0180e;
+  --oscuro: #000;
+  --titulos: "Arima Madurai", cursive;
+  --parrafos: "Mulish";
+}
+
+html {
+  box-sizing: border-box;
+  font-size: 62.5%;
+}
+body {
+  font-size: 1.6 rem;
+  overflow-x: hidden; /* ocultar la barra q sale debajo cuando sale el menu de pasiones*/
+}
+*,
+*::after,
+*::before {
+  box-sizing: inherit;
+}
+/* ********************************************GENERICOS******************************** */
+.contenedor {
+  max-width: 120rem;
+  margin: 0 auto;
+  width: 95%;
+}
+
+img {
+  max-width: 100%;
+}
+
+/* ********************************************ENCABEZADO******************************** */
+.contenido-navegacion {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.ocultar {
+  display: none;
+}
+.btn-cerrar {
+  font-size: 3rem;
+  color: var(--blanco);
+  position: absolute; /*para q la X aparesca encima y a la derecha*/
+  top: 0;
+  right: 20px;
+  user-select: none;
+}
+.pantalla-completa {
+  position: absolute;
+  top: 0;
+  right: 0;
+  left: 0;
+  bottom: 0;
+  background-color: rgb(0, 0, 0, 0.5);
+  z-index: 3;
+}
+@keyframes desplazamiento {
+  0% {
+    transform: translateX(100%);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+.btn-cerrar:hover {
+  /*lo represento con estos colores para ilustrar los colores de la bandera del Uruguay*/
+  color: var(--rojo);
+  cursor: pointer;
+  transition: color 0.3s ease-in-out;
+}
+
+.btn-azul {
+  background-color: var(--azul);
+  border: none;
+  display: inline-block;
+  margin-bottom: 2rem;
+  font-family: var(--parrafos);
+}
+.boton-tematicas :hover {
+  cursor: pointer;
+  background-color: #2bd0bd;
+  color: #eeef9e;
+}
+.contenedor-navegacion {
+  background-color: var(--oscuro);
+  position: fixed; /*para que se muestre durante toda la web*/
+  width: 100%;
+  z-index: 5; /*para resaltar por encima del elemento que tenga z-index menor*/
+}
+.logo h2,
+.navegacion a {
+  color: var(--blanco);
+  margin-left: 25px;
+}
+
+.navegacion a {
+  text-decoration: none;
+  font-size: 2rem;
+  padding: 1rem;
+  display: block;
+  transition: color 0.3s ease-in-out;
+  text-align: center; /*enlaces centrados porque estan en movil*/
+}
+@media (min-width: 768px) {
+  .navegacion a {
+    /*enlaces izquierda porque estan en escritorio o tableta*/
+    text-align: left;
+  }
+}
+.navegacion {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  height: 100vh; /*para que efecto oscuro ocupe toda la navegacion*/
+  background-color: var(--oscuro);
+  /* padding: 3 rem 4rem; */
+  animation: desplazamiento 0.5s ease-in-out;
+}
+/*hago el hover de amarillo y azul ya que representan el color de la bandera de Uruguay con el
+ blanco por defecto que tienen los item de la navegación*/
+.navegacion a:nth-child(even):hover {
+  /* nth se utiliza para dar formato a los elementos hijos-Impares */
+  color: var(--amarillo);
+}
+.navegacion a:nth-child(odd):hover {
+  /* nth se utiliza para dar formato a los elementos hijos-PARES */
+  color: var(--azul);
+}
+.navegacion a:first-of-type {
+  /*para que solo agarre el formato el inicio o sea el primer elemento*/
+  margin-top: 8rem;
+}
+/* CREANDO EL MENU */
+.hamburguesa span {
+  background-color: var(--blanco);
+  display: block; /*me permite que los span se ubiquen uno debajo del otro*/
+  width: 5rem;
+  height: 0.5rem;
+  margin-bottom: 0.5rem;
+  margin-right: 25px;
+  cursor: pointer;
+}
+/* ********************************************VIDEO******************************** */
+
+video {
+  width: 100%;
+  height: 100%;
+}
+.contenido-header {
+  position: relative;
+}
+.contenido-header::before {
+  content: "";
+  position: absolute; /*para poder tener acceso a toda la pantalla y aplicarle la transparencia*/
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgb(0, 0, 0, 0.5);
+}
+
+.texto-encabezado {
+  position: absolute;
+  z-index: 2;
+  width: 100%;
+  height: 80%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.texto-encabezado h2 {
+  /*para movil*/
+  color: var(--blanco);
+  font-size: 6rem;
+}
+@media (min-width: 768px) {
+  .texto-encabezado h2 {
+    font-size: 8rem;
+  }
+}
+
+.btn {
+  text-decoration: none;
+  text-transform: capitalize;
+  color: var(--blanco);
+  font-size: 2rem;
+  padding: 1rem 3rem;
+  border-radius: 5px;
+  transition: all 0.3s ease-in-out;
+}
+@media (min-width: 768px) {
+  .btn {
+    font-size: 2.2rem;
+  }
+}
+
+.bordes {
+  border: 3px solid var(--blanco);
+}
+@media (min-width: 768px) {
+  .bordes {
+    border: 4px solid var(--blanco);
+  }
+}
+.bordes:hover {
+  background-color: var(--azul);
+  color: var(--blanco);
+  border: 3px solid var(--amarillo);
+}
+
+/****SOBRE NOSOTROS (Uruguay)*****/
+.contenedor-nosotros {
+  padding-top: 5rem;
+}
+@media (min-width: 798px) {
+  /*control+shif+p ponemos snipes*/
+  .contenedor-nosotros {
+    display: flex;
+    justify-content: space-between;
+  }
+}
+.texto-nosotros,
+.imagenes-nosotros {
+  flex: 0 0 calc(50% - 1rem);
+}
+.texto-nosotros .bienvenida {
+  font-size: 3rem;
+  color: var(--oscuro);
+  text-align: center;
+}
+@media (min-width: 768px) {
+  .texto-nosotros .bienvenida {
+    text-align: left;
+  }
+}
+.texto-nosotros h1 {
+  font-size: 5rem;
+  text-align: center;
+}
+@media (min-width: 768px) {
+  .texto-nosotros h1 {
+    text-align: left;
+  }
+}
+.texto-nosotros p {
+  font-size: 2rem;
+  text-align: center;
+}
+@media (min-width: 768px) {
+  .texto-nosotros p {
+    text-align: left;
+  }
+}
+.d-block {
+  width: 150px;
+  height: 90px;
+}
+.imagenes-nosotros {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.imagenes-nosotros img {
+  border-radius: 5px;
+  height: 100%;
+  width: 100%;
+}
+.imagen1,
+.imagen2 {
+  flex: 0 0 calc(50% - 1rem);
+}
+.imagen2 img {
+  margin-bottom: 1rem;
+}
+
+/******************************************** (Tematicas)**************/
+.texto-tematicas {
+  text-align: center;
+  font-size: 5rem;
+}
+.boton-tematicas {
+  margin-left: 16rem;
+}
+
+@media (min-width: 768px) {
+  .tematicas {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+}
+.tematica {
+  flex: 0 0 calc(33.3% - 1rem);
+  border: 0.1rem solid #e1e1e1;
+  padding: 2rem;
+  border-radius: 5px;
+}
+
+.tematica h2 {
+  text-align: center;
+}
+.tematica p {
+  font-size: 1.5rem;
+  text-align: center;
+}
+
+.tematica img {
+  width: 600px;
+  height: 300px;
+  border-radius: 50%;
+}
+
+.separador {
+  background-image: url("../acces/img/dcopa\ mundial\ fifa.jpeg");
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  position: relative;
+  z-index: 3;
+}
+.separador::before {
+  /* before con la ayda del content: ¨ ¨ para poder agregar el efecto oscuro a la
+   foto para que las letras de los textos se aprecien bien*/
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgb(0, 0, 0, 0.5);
+  z-index: -1;
+}
+.contenido-separador {
+  padding: 5rem;
+}
+.contenido-separador h2 {
+  font-size: 5rem;
+  color: var(--blanco);
+  text-align: center;
+}
+
+@media (min-width: 768px) {
+  .contenido-separador h2 {
+    font-size: 5rem;
+    color: var(--blanco);
+    text-align: left;
+  }
+}
+.contenido-separador p {
+  color: var(--blanco);
+  font-size: 3rem;
+  text-align: center;
+}
+@media (min-width: 168px) {
+  .contenido-separador p {
+    text-align: left;
+  }
+}
+/****************************SECCION FUTBOL******************************************/
+.futbol h2 {
+  background-color: var(--azul);
+  display: inline-block;
+  padding: 1rem 3rem;
+  color: var(--blanco);
+  font-size: 4rem;
+}
+
+@media (min-width: 768px) {
+  .contenido-futbol {
+    display: flex;
+    /* justify-content: space-between; */
+    gap: 10%;
+  }
+}
+.texto-futbol,
+.imagen-futbol {
+  flex: 0 0 calc(50% - 1rem);
+}
+.imagen-futbol img {
+  height: 50vh;
+}
+@media (min-width: 768px) {
+  .imagen-futbol img {
+    height: 50vh;
+  }
+}
+
+.texto-futbol h3 {
+  font-size: 3rem;
+}
+.texto-futbol p {
+  font-size: 2rem;
+}
+.formulario-contacto {
+  padding: 5rem;
+}
+/***********************************CONTACTANOS***************************/
+@media (min-width: 768px) {
+  .formulario-contacto {
+    display: flex;
+  }
+}
+
+.informacion-contacto {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.informacion-contacto,
+.formulario {
+  flex: 0 0 calc(50% - 1rem);
+}
+
+.informacion-contacto {
+  background-color: var(--oscuro);
+  padding: 2rem;
+}
+.informacion-contacto h3,
+.informacion-contacto p,
+.redes-sociales i {
+  color: var(--blanco);
+}
+.informacion-contacto h3 {
+  font-size: 4rem;
+  font-family: var(--titulos);
+}
+
+.informacion-contacto p {
+  font-size: 2rem;
+}
+.informacion-contacto i {
+  margin-right: 1rem;
+}
+.redes-sociales {
+  font-size: 3rem;
+}
+.formulario {
+  padding: 5rem;
+}
+
+.input-formulario label {
+  display: block;
+  font-size: 2rem;
+  font-family: var(--parrafos);
+  margin-bottom: 1.5rem;
+}
+.input-formulario input, /*3:43:37*/
+.input-formulario textarea {
+  width: 100%;
+}
+.input-formulario input,
+.input-formulario textarea {
+  padding: 2rem 1.6 rem;
+  border: 1px solid #e1e1e1;
+  border-radius: 5px;
+  outline: none; /*3:44:49  outline quita el border negro que ponía*/
+  font-family: var(--parrafos);
+}
+.input-formulario textarea {
+  height: 20rem;
+  resize: none; /*3:45:45  evita que el usiario agrante el texarea*/
+}
+.btn-formulario {
+  margin-top: 2rem;
+}
+/******************************** Pie de Página*/
+.pie-pagina {
+  margin-top: 5rem;
+  background-color: rgb(20, 20, 20);
+  padding: 5rem;
+
+  font-family: var(--parrafos);
+}
+@media (min-width: 768px) {
+  .contenedor-piepagina {
+    display: flex;
+    justify-content: space-between;
+  }
+}
+
+.info {
+  flex: 0 0 calc(25% - 1rem);
+  margin-bottom: 2rem;
+}
+
+.info h3,
+.info p {
+  color: var(--blanco);
+  text-align: center;
+}
+.info h3 {
+  font-size: 2.2rem;
+}
+.info p {
+  font-size: 1.8rem;
+}
+.redes-pie {
+  text-align: center;
+}
+.info input[type="email"] {
+  font-family: var(--parrafos);
+  display: inline-block;
+  margin-bottom: 1rem;
+  padding: 1rem;
+  border-radius: 5px;
+  outline: none;
+  width: 100%;
+}
+.info input[type="submit"] {
+  padding: 1rem 1.2rem;
+  font-size: 1.5rem;
+}
+
+.footer {
+  text-align: center;
+  background-color: var(--oscuro);
+  color: var(--blanco);
+  padding: 3rem;
+  font-size: 2rem;
+  font-family: var(--titulos);
+}

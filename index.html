@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>El país</title>
+    <script
+      src="https://kit.fontawesome.com/0106fe51f8.js"
+      crossorigin="anonymous"
+    ></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Arima:wght@100..700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200..1000;1,200..1000&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/normalize.css" />
+    <!-- resetea los estilos que el navegador pone por defecto -->
+
+    <link rel="stylesheet" href="css/estilos.css" />
+  </head>
+  <body>
+    <header class="encabezado">
+      <div class="contenedor-navegacion">
+        <div class="contenido-navegacion">
+          <div class="logo">
+            <h2>
+              <span style="color: rgb(252, 228, 16)"> El</span
+              ><span style="color: rgb(224, 247, 206)">pa</span
+              ><span style="color: rgb(54, 195, 220)">ís</span>
+            </h2>
+          </div>
+          <nav class="navegacion ocultar">
+            <a href="#inicio">Inicio</a>
+            <a href="#nosotros">Sobre Nosotros</a>
+            <a href="#pasiones">Pasiones</a>
+            <a href="#futbol">Futbol</a>
+            <a href="#contacto">Contacto</a>
+          </nav>
+          <div class="hamburguesa"><span></span><span></span><span></span></div>
+        </div>
+      </div>
+      <div class="contenido-header" id="inicio">
+        <div class="contenedor-encabezado">
+          <div class="texto-encabezado">
+            <h2>Bienvenidos !</h2>
+            <a href="#pasiones" class="btn bordes">Nuestras pasiones</a>
+          </div>
+          <video autoplay loop muted>
+            <source
+              src="acces/URUGUAY EN UNA PALABRA - Uruguay Natural (720p, h264).mp4"
+            />
+          </video>
+        </div>
+      </div>
+    </header>
+
+    <div class="contenedor-nosotros contenedor" id="nosotros">
+      <div class="texto-nosotros">
+        <p class="bienvenida">Bienvenido a!</p>
+        <h1>Uruguay</h1>
+        <p>
+          Ubicación: sudeste de América del Sur, limita con Brasil al norte y
+          noreste, con Argentina al oeste, con el Océano Atlántico al este, y
+          con el Río de la Plata al sur. Población total: 3.499.451 personas,
+          según el Censo Nacional 2023. Es un pais que se destaca en la economia
+          y el comercio y un gran ejemplo de esto es en las exportaciones de
+          carne bovina, celulosa, soja, leche concentrada, arroz. Sociedad,
+          cultura y otros aspectos Idioma: principalmente el español (dialecto
+          rioplatense). En zonas fronterizas se habla también portuñol o
+          portugués de modo informal. Wikipedia +1 Educación: Uruguay tiene
+          históricamente índices elevados de alfabetización. Wikipedia +2
+          welcomeuruguay.com +2 Sector tecnológico: la Cámara Uruguaya de
+          Tecnologías de la Información (CUTI) agrupa muchas empresas TIC y ha
+          contribuido al desarrollo del sector digital en el país. Wikipedia
+          Ganadería: fundamental en la economía; Uruguay produce carne bovina y
+          ovina con estándares de trazabilidad, exportando sus productos a
+          numerosos países. Wikipedia Desafíos actuales: Presupuestarios y
+          fiscales — el país enfrenta déficits y presión por consolidación
+          fiscal. Gub.uy +2 BBVA Research +2 Enfriamiento económico — aunque hay
+          crecimiento, hay señales de desaceleración. BBVA Research +2 Deloitte
+          +2 Inflación y estabilidad monetaria — mantener la inflación dentro de
+          metas es un objetivo clave.
+        </p>
+        <a href="#contacto" class="btn btn-azul">Contactar</a>
+      </div>
+      <div class="imagenes-nosotros">
+        <div class="imagen1">
+          <img data-src="acces/img/gmate.jpeg" alt="mate_fondo_amarillo" />
+        </div>
+        <div class="imagen2">
+          <img data-src="acces/img/tciudad_vieja.jpeg " alt="ciudad_vieja" />
+          <img data-src="acces/img/Candombe.jpeg " alt="Candombe" />
+        </div>
+      </div>
+    </div>
+
+    <section class="pasiones-contenedor" id="pasiones">
+      <h2 class="texto-tematicas">Pasiones Populares</h2>
+      <div class="boton-tematicas">
+        <!-- Pongo las clases a los botones porque con estas los utilisare en java script -->
+        <button class="todos btn btn-azul">Todos</button>
+        <button class="deportes btn btn-azul">Deporte</button>
+        <button class="culturas btn btn-azul">Cultura</button>
+        <button class="gastronomias btn btn-azul">Gastronomía</button>
+        <button class="turismos btn btn-azul">Turismo</button>
+      </div>
+
+      <div class="tematicas">
+        <div class="tematica" data-tematica="deporte">
+          <img data-src="acces/img/dcopa mundial 1930.jpeg" alt="deporte" />
+          <!-- pongo **data-src** para que se genere con java script -->
+          <h2>Seleción Uruguaya</h2>
+          <p>Copa mundial 1930.Salimos victoriosos !</p>
+        </div>
+
+        <div class="tematica" data-tematica="deporte">
+          <img data-src="acces/img/dcopa undial 1950.jpeg" alt="deporte" />
+          <h2>Seleción Uruguaya</h2>
+          <p>Copa mundial 1950.Salimos victoriosos !</p>
+        </div>
+
+        <div class="tematica" data-tematica="deporte">
+          <img data-src="acces/img/dequipo seleccion uey.jpeg" alt="deporte" />
+          <h2>Seleción Uruguaya</h2>
+          <p>Equipo de futbool del Uruguay en tiempos modernos</p>
+        </div>
+
+        <div class="tematica" data-tematica="cultura">
+          <img data-src="acces/img/ctangoArtigas.jpeg" alt="cultura" />
+          <h2>Tango</h2>
+          <p>
+            Compartido con Argentina, también parte de la identidad uruguaya.
+          </p>
+        </div>
+
+        <div class="tematica" data-tematica="cultura">
+          <img data-src="acces/img/carnaval2025(Mugra).jpeg" alt="cultura" />
+          <h2>Carnaval 2025</h2>
+          <p>
+            El más grande del mundo con 40 dias, Tiene desfiles, tablados
+            barriales y concursos de agrupaciones (murgas, parodistas,
+            comparsas).
+          </p>
+        </div>
+
+        <div class="tematica" data-tematica="cultura">
+          <img data-src="acces/img/Candombe.jpeg" alt="cultura" />
+          <h2>Candombe</h2>
+          <p>Patrimonio Cultural Inmaterial de la Humanidad (UNESCO).</p>
+        </div>
+
+        <div class="tematica" data-tematica="gastronomica">
+          <img data-src="acces/img/gasado uruguayo2.jpeg" alt="gastronomica" />
+          <h2>Asado Uruguayo</h2>
+          <p>
+            El asado es la comida típica nacional. Uruguay es reconocido por su
+            carne de alta calidad.
+          </p>
+        </div>
+        <div class="tematica" data-tematica="gastronomica">
+          <img
+            data-src="acces/img/gmilanesaalpan(Chivito).jpeg"
+            alt="gastronomica"
+          />
+          <h2>Milanesa al pan</h2>
+          <p>
+            También conocido como chivito. Sándwich icónico del país. Pan con
+            carne de lomo, jamón, queso, huevo, lechuga, tomate y
+            acompañamientos (papas fritas o ensalada rusa).
+          </p>
+        </div>
+
+        <div class="tematica" data-tematica="gastronomica">
+          <img data-src="acces/img/gvinoTannat2.jpeg" alt="gastronomica" />
+          <h2>Vino Tannat</h2>
+          <p>
+            El vino Tannat se elabora con la uva tinta del mismo nombre,
+            originaria del suroeste de Francia, pero que hoy en día es la uva
+            insignia de Uruguay.
+          </p>
+        </div>
+
+        <div class="tematica" data-tematica="turismo">
+          <img data-src="acces/img/playa_Brava.jpg" alt="turismo" />
+          <h2>La Mano Punta del Este(Playa Brava)</h2>
+          <p>
+            Simboliza al hombre que emerge a la vida y también sirve como una
+            advertencia sobre las fuertes corrientes y los peligros del mar en
+            esa playa.
+          </p>
+        </div>
+        <div class="tematica" data-tematica="turismo">
+          <img data-src="acces/img/tvalle_del_lunarejo.jpg" alt="turismo" />
+          <h2>Valle del Lunarejo</h2>
+          <p>
+            Este es un destino muy recomendado para quienes buscan contacto con
+            la naturaleza, experimentar la vida de campo y compartir con los
+            lugareños, hacer caminatas, observar aves y pegarse un baño con
+            aguas cristalinas.
+          </p>
+        </div>
+        <div class="tematica" data-tematica="turismo">
+          <img data-src="acces/img/tciudad_vieja.jpeg" alt="turismo" />
+          <h2>Ciudad Vieja</h2>
+          <p>
+            Fundada en 1724, es el distrito histórico de la ciudad y el origen
+            de la fortificación española amurallada, que protegía el estratégico
+            puerto.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <div class="separador">
+      <div class="contenido-separador contenedor">
+        <h2>Retomar la aventura</h2>
+        <p>Siempre tener presente: "Recordar es volver a vivir."</p>
+        <a href="#" class="btn btn-azul">Volver a explorar</a>
+      </div>
+    </div>
+    <section class="futbol contenedor" id="futbol">
+      <h2>Hablemos de futbool</h2>
+      <div class="contenido-futbol">
+        <div class="texto-futbol">
+          <h3>
+            La Primera División de Uruguay, llamada oficialmente Liga AUF
+            Uruguaya, es la máxima categoría del sistema de ligas de fútbol de
+            Uruguay, y es organizada por la Asociación Uruguaya de Fútbol.
+          </h3>
+          <p>
+            Fundación: 10 de junio de 1900 <br />
+            Campeón actual: Peñarol (52-47)<br />
+            Clasificación a: Copa Libertadores; Copa Sudamericana;Supercopa
+            Uruguaya<br />
+            Descenso a: Segunda División<br />
+            Equipos participantes: 16 <br />Goleador histórico: F. Morena
+            (228)<br />
+            Lema: Fábrica de talentos
+          </p>
+          <a href="#nosotros" class="btn btn-azul">Leer biografía</a>
+        </div>
+        <div class="imagen-futbol">
+          <img
+            data-src="acces/img/dnacional y peñarol.jpeg"
+            alt="copa mundial de fifa"
+          />
+        </div>
+      </div>
+    </section>
+
+    <div class="formulario-contacto contenedor" id="contacto">
+      <div class="informacion-contacto">
+        <h3>Contactanos</h3>
+        <p>
+          <i class="fa-solid fa-location-dot"></i> Gneral Jose María Luna 1175
+        </p>
+        <p><i class="fa-solid fa-envelope"></i> zamoraponcey@gmail.com</p>
+        <p><i class="fa-solid fa-phone"></i> 092481374</p>
+
+        <div class="redes-sociales">
+          <i class="fa-brands fa-facebook"></i>
+          <i class="fa-brands fa-twitter"></i>
+          <i class="fa-brands fa-instagram"></i>
+        </div>
+      </div>
+      <form class="formulario">
+        <div class="input-formulario">
+          <label for="nombre">Nombre</label>
+          <!-- <label for="nombre">Nombre</label> el por dentro del label lo q haces es q cuando le de clic al nombre se ponga el cursor en el imput  -->
+          <input type="text" placeholder="Pedro" id="nombre" />
+        </div>
+
+        <div class="input-formulario">
+          <label for="apellido">Apellido</label>
+          <input type="text" placeholder="Apellido" id="apellido" />
+        </div>
+
+        <div class="input-formulario">
+          <label for="correo">Correo</label>
+          <input type="email" placeholder="gmail@gmail.com" id="correo" />
+        </div>
+
+        <div class="input-formulario">
+          <label for="telefono">Phone</label>
+          <input type="tel" placeholder="+63 059801" id="telefono" />
+        </div>
+
+        <div class="input-formulario">
+          <label for="mensaje">Mensaje</label>
+          <textarea></textarea>
+        </div>
+        <div class="btn-formulario">
+          <input type="submit" class="btn btn-azul" value="Enviar" />
+        </div>
+      </form>
+    </div>
+    <!-- ----------------------------------PIE DE PAGINA---------------------------------->
+    <div class="pie-pagina">
+      <div class="contenedor-piepagina contenedor">
+        <div class="info">
+          <h3>Dirección</h3>
+          <p>General Jose María Luna 1175</p>
+        </div>
+
+        <div class="info">
+          <h3>Dias Especiale</h3>
+          <p>Sabados y Jueves 7am - 11pm</p>
+          <p>+598 92 481 374</p>
+        </div>
+
+        <div class="info">
+          <h3>Horarios</h3>
+          <p>Lunes - Domingos 7am - 11pm</p>
+          <div class="redes-sociales redes-pie">
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-twitter"></i>
+            <i class="fa-brands fa-instagram"></i>
+          </div>
+        </div>
+
+        <div class="info">
+          <h3>Noticias</h3>
+          <p>Suscribete para recibir más noticias</p>
+          <input type="email" placeholder="Tu Correo" />
+          <input type="submit" class="btn btn-azul" value="Suscribirse" />
+        </div>
+      </div>
+    </div>
+    <footer class="footer">
+      <p>
+        Todos los derechos reservados &copy; 2025
+        <span style="color: rgb(252, 228, 16)"> El</span
+        ><span style="color: rgb(224, 247, 206)">pa</span
+        ><span style="color: rgb(54, 195, 220)">ís</span>
+        desarrollado por ing.Yainier Zamora
+      </p>
+    </footer>
+    <script defer src="js/app.js"></script>
+  </body>
+</html>
